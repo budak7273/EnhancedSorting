@@ -1,8 +1,7 @@
 #include "EnhancedSorting.h"
 #include "Patching/NativeHookManager.h"
-#include "FGItemDescriptor.h"
+#include "Resources/FGItemDescriptor.h"
 #include "FGInventoryComponent.h"
-#include "ItemAmount.h"
 
 #define LOCTEXT_NAMESPACE "FEnhancedSortingModule"
 

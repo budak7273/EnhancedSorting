@@ -3,7 +3,7 @@
 	"Version": 1,
 	"VersionName": "1.0.3",
 	"SemVersion": "1.0.3",
-	"GameVersion": ">=416835",
+	"GameVersion": ">=491125",
 	"FriendlyName": "Enhanced Sorting",
 	"Description": "Rewrites the base-game \"Sort Inventory\" function to respect filtered slots.",
 	"Category": "Modding",
@@ -27,7 +27,7 @@
 		{
 			"Name": "SML",
 			"Enabled": true,
-			"SemVersion": "^3.11.1"
+			"SemVersion": "^3.12.0"
 		}
 	]
 }
